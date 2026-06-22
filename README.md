@@ -37,7 +37,7 @@ I'm a **Data & AI Engineer** with 5+ years of hands-on experience in IT infrastr
 ### 💼 Work Experience
 
 **IT Staff** — *PT Bank Rakyat Indonesia* (2021 – 2026)
-Transformed raw business data across branch, sub-branch, and unit offices into actionable insights for strategic decision-making, while maintaining critical IT infrastructure (network, servers, ATM/CRM, EDC, CCTV) with 100% ATM/CRM reliability. *Resigned in 2026 to pursue a full-time transition into Data Science.*
+Transformed raw business data across branch, sub-branch, and unit offices into actionable insights for strategic decision-making, while maintaining critical IT infrastructure (network, servers, ATM/CRM, EDC, CCTV) with 100% ATM/CRM reliability. *Resigned in April 2026 to pursue a full-time transition into Data Science.*
 
 **IT Support & Developer** — *PT Arina Multikarya* (2020 – 2021)
 Built a tax processing system for 15,000+ employees, cutting processing time from 1 day to 30 minutes, and developed a nationwide GPS-based attendance system.
